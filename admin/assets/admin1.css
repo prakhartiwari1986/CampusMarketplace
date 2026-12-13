@@ -1,0 +1,44 @@
+body{
+    background:#f4f6f9;
+}
+
+.content{
+    padding:25px;
+}
+
+.card{
+    border-radius:15px;
+}
+
+.card-header{
+    font-weight:bold;
+}
+
+.table th{
+    background:#f8f9fa;
+}
+
+@media(max-width:992px){
+
+.content{
+    margin-left:0!important;
+    width:100%;
+}
+
+}
+
+@media(max-width:768px){
+
+.card-body h2{
+    font-size:28px;
+}
+
+.card-body i{
+    font-size:40px;
+}
+
+h2{
+    font-size:24px;
+}
+
+}
